@@ -1,0 +1,6 @@
+{
+  "name": "BIRAT",
+  "description": "BIRAT — Official personal portfolio of Birat Sukla Baidya. Web Developer, Graphic Designer, AI Creator, and Video Editor creating digital experiences that inspire.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
